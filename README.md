@@ -1,8 +1,11 @@
 # LibDovi
 
+> **Modified copy.** This is a frozen copy of [LibDovi](https://github.com/superuser404notfound/LibDovi) 2.2.0, kept for Dax Connect.
+> Changed on 2026-11-26: the docs and comments name the engine that uses it, DaxEngine. The code and the prebuilt library are unchanged. The license is unchanged: see LICENSE.
+
 [libdovi](https://github.com/quietvoid/dovi_tool) (the C API of the `dolby_vision` Rust crate, the reference Dolby Vision RPU library behind `dovi_tool`) cross-compiled for Apple platforms and packaged as a SwiftPM binary target.
 
-Used by [AetherEngine](https://github.com/superuser404notfound/AetherEngine) to convert Dolby Vision Profile 7 RPUs to single-layer Profile 8.1 live (`dovi_convert_rpu_with_mode(rpu, 2)`), so the player engages real Dolby Vision on dual-layer UHD-BD remuxes instead of plain HDR10.
+Used by [DaxEngine](https://github.com/daxplayer19-collab/DaxEngine) to convert Dolby Vision Profile 7 RPUs to single-layer Profile 8.1 live (`dovi_convert_rpu_with_mode(rpu, 2)`), so the player engages real Dolby Vision on dual-layer UHD-BD remuxes instead of plain HDR10.
 
 ## Consuming
 
